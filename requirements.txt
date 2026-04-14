@@ -1,0 +1,38 @@
+# Morocco Regulatory Intelligence Platform
+# Python Dependencies
+
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Database
+psycopg2-binary>=2.9.9  # PostgreSQL (optional)
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+
+# Text Processing
+langdetect>=1.0.9
+
+# Web Scraping (optional, for advanced crawling)
+# scrapy>=2.11.0
+
+# AI/ML (when integrating LLMs)
+# anthropic>=0.18.0  # Claude API
+# openai>=1.12.0     # Alternative
+
+# Dashboard (Phase 6)
+# streamlit>=1.31.0
+# plotly>=5.18.0
+# pandas>=2.1.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2024.1
+
+# Development
+pytest>=8.0.0
+black>=24.1.0
+flake8>=7.0.0
